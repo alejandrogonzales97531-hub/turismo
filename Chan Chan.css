@@ -1,0 +1,112 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUENTE Y FONDO */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #f7f0e8, #ffffff);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), 
+                url('https://upload.wikimedia.org/wikipedia/commons/9/9b/Machu_Picchu%2C_Peru.jpg') no-repeat center center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 6rem 2rem 4rem;
+}
+
+header h1 {
+    font-size: 3.2rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    border-bottom: 3px solid #ffd700;
+    display: inline-block;
+    padding-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 1rem auto;
+    color: #ffe4b5;
+}
+
+header img {
+    margin-top: 2rem;
+    max-width: 600px;
+    width: 90%;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    border: 4px solid #fff;
+}
+
+/* SECCIONES INFORMATIVAS */
+section.info {
+    max-width: 900px;
+    margin: 4rem auto;
+    padding: 2rem;
+    background-color: #fffdf5;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+section.info:hover {
+    transform: scale(1.01);
+}
+
+section.info h2 {
+    font-size: 2rem;
+    color: #704214;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #d4a373;
+    padding-bottom: 0.5rem;
+}
+
+section.info p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #3d2c1c;
+    margin-bottom: 1rem;
+}
+
+section.info img {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin: 1.5rem auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border: 3px solid #ddd;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    section.info {
+        padding: 1.5rem;
+    }
+
+    section.info h2 {
+        font-size: 1.5rem;
+    }
+
+    section.info p {
+        font-size: 1rem;
+    }
+}
